@@ -1,0 +1,352 @@
+{
+  "cities": [
+    {
+      "cityName": "Shenzhen",
+      "country": "China",
+      "emoji": "🇨🇳",
+      "date": "2025-02-10T09:24:11.863Z",
+      "notes": "Work",
+      "position": {
+        "lat": 22.54554,
+        "lng": 114.0683
+      },
+      "id": 710394729
+    },
+    {
+      "cityName": "Macau",
+      "country": "SAR of China",
+      "emoji": "🇲🇴",
+      "date": "2023-07-25T09:24:11.863Z",
+      "notes": "Amazing 😃",
+      "position": {
+        "lat": 22.210928,
+        "lng": 113.552971
+      },
+      "id": 744319456
+    },
+    {
+      "cityName": "Shanghai",
+      "country": "China",
+      "emoji": "🇨🇳",
+      "date": "2021-10-29T15:59:59.138Z",
+      "notes": "Quaratine",
+      "position": {
+        "lat": 31.22222,
+        "lng": 121.45806
+      },
+      "id": 71438920189
+    },
+    {
+      "cityName": "Manila",
+      "country": "Philippines",
+      "emoji": "🇵🇭",
+      "date": "2019-08-15T08:22:53.976Z",
+      "notes": "Family and chill",
+      "position": {
+        "lat": 14.599512,
+        "lng": 120.984222
+      },
+      "id": 17806751215
+    },
+    {
+      "cityName": "Durban",
+      "country": "South Africa",
+      "emoji": "🇿🇦",
+      "date": "2019-02-16T15:59:59.138Z",
+      "notes": "Birthday for a friend",
+      "position": {
+        "lat": -29.883333,
+        "lng": 31.049999
+      },
+      "id": 1780675135353654
+    },
+    {
+      "cityName": "Beijing",
+      "country": "China",
+      "emoji": "🇨🇳",
+      "date": "2017-09-15T15:59:59.138Z",
+      "notes": "The start of a decade",
+      "position": {
+        "lat": 39.916668,
+        "lng": 116.383331
+      },
+      "id": 739319283
+    },
+    {
+      "cityName": "Cape Town",
+      "country": "South Africa",
+      "emoji": "🇿🇦",
+      "date": "2017-09-10T15:59:59.138Z",
+      "notes": "My favorite city so far!",
+      "position": {
+        "lat": -33.91886,
+        "lng": 18.4233
+      },
+      "id": 739303303
+    },
+    {
+      "cityName": "Jeju Islands",
+      "country": "South Korea",
+      "emoji": "🇰🇷",
+      "date": "2017-07-03T15:59:59.138Z",
+      "notes": "Work for the next 2 years",
+      "position": {
+        "lat": 33.5097,
+        "lng": 126.5219
+      },
+      "id": 7390293420
+    },
+    {
+      "cityName": "Bali",
+      "country": "Indonesia",
+      "emoji": "🇮🇩",
+      "date": "2017-02-21T15:59:59.138Z",
+      "notes": "Holiday Trip",
+      "position": {
+        "lat": -8.369769479152,
+        "lng": 115.13178541163
+      },
+      "id": 71193420
+    },
+    {
+      "cityName": "Boracay",
+      "country": "Philippines",
+      "emoji": "🇵🇭",
+      "date": "2017-02-15T15:59:59.138Z",
+      "notes": "Holiday Trip",
+      "position": {
+        "lat": 11.968603,
+        "lng": 121.918381
+      },
+      "id": 7000028370
+    },
+    {
+      "cityName": "Osaka",
+      "country": "Japan",
+      "emoji": "🇯🇵",
+      "date": "2016-07-29T15:59:59.138Z",
+      "notes": "Girl trip",
+      "position": {
+        "lat": 34.672314,
+        "lng": 135.484802
+      },
+      "id": 72304837567
+    },
+    {
+      "cityName": "Mokpo",
+      "country": "South Korea",
+      "emoji": "🇰🇷",
+      "date": "2016-07-09T15:59:59.138Z",
+      "notes": "Girl trip",
+      "position": {
+        "lat": 34.7667,
+        "lng": 126.35
+      },
+      "id": 72304837538
+    },
+    {
+      "cityName": "Busan",
+      "country": "South Korea",
+      "emoji": "🇰🇷",
+      "date": "2016-04-02T15:59:59.138Z",
+      "notes": "Work for the next 2 years",
+      "position": {
+        "lat": 35.166668,
+        "lng": 129.066666
+      },
+      "id": 734049567
+    },
+    {
+      "cityName": "Yeosu",
+      "country": "South Korea",
+      "emoji": "🇰🇷",
+      "date": "2016-03-26T15:59:59.138Z",
+      "notes": "Work trip",
+      "position": {
+        "lat": 34.7628,
+        "lng": 127.6653
+      },
+      "id": 73029867220
+    },
+    {
+      "cityName": "Seoul",
+      "country": "South Korea",
+      "emoji": "🇰🇷",
+      "date": "2015-10-31T15:59:59.138Z",
+      "notes": "Halloween",
+      "position": {
+        "lat": 37.5326,
+        "lng": 127.024612
+      },
+      "id": 733038492567
+    },
+    {
+      "cityName": "Gwangju",
+      "country": "South Korea",
+      "emoji": "🇰🇷",
+      "date": "2015-01-04T15:59:59.138Z",
+      "notes": "Work for the next 2 years",
+      "position": {
+        "lat": 35.15472,
+        "lng": 126.91556
+      },
+      "id": 7393567511
+    },
+    {
+      "cityName": "Penang",
+      "country": "Malaysia",
+      "emoji": "🇲🇾",
+      "date": "2014-11-18T08:22:53.976Z",
+      "notes": "First job as a graduate",
+      "position": {
+        "lat": 5.285153,
+        "lng": 100.456238
+      },
+      "id": 73734032765
+    },
+    {
+      "cityName": "Krabi",
+      "country": "Thailand",
+      "emoji": "🇹🇭",
+      "date": "2014-10-15T08:22:53.976Z",
+      "notes": "First job as a graduate",
+      "position": {
+        "lat": 8.0863,
+        "lng": 98.906283
+      },
+      "id": 7372384968
+    },
+    {
+      "cityName": "Bangkok",
+      "country": "Thailand",
+      "emoji": "🇹🇭",
+      "date": "2014-09-26T08:22:53.976Z",
+      "notes": "Teacher training",
+      "position": {
+        "lat": 13.75398,
+        "lng": 100.50144
+      },
+      "id": 7372386065
+    },
+    {
+      "cityName": "Reading",
+      "country": "United Kingdom",
+      "emoji": "🇬🇧",
+      "date": "2010-07-10T08:22:53.976Z",
+      "notes": "Birthday trip",
+      "position": {
+        "lat": 51.45625,
+        "lng": -0.97113
+      },
+      "id": 7372332343
+    },
+    {
+      "cityName": "Amsterdam",
+      "country": "The Netherlands",
+      "emoji": "🇳🇱",
+      "date": "2012-07-22T08:22:53.976Z",
+      "notes": "Birthday trip",
+      "position": {
+        "lat": 52.377956,
+        "lng": 4.89707
+      },
+      "id": 7372386374
+    },
+    {
+      "cityName": "Bristol",
+      "country": "United Kingdom",
+      "emoji": "🇬🇧",
+      "date": "2012-04-17T08:22:53.976Z",
+      "notes": "Friend visit",
+      "position": {
+        "lat": 51.454514,
+        "lng": -2.58791
+      },
+      "id": 75098256
+    },
+    {
+      "cityName": "Derby",
+      "country": "United Kingdom",
+      "emoji": "🇬🇧",
+      "date": "2012-04-17T08:22:53.976Z",
+      "notes": "Festival",
+      "position": {
+        "lat": 52.916668,
+        "lng": -1.466667
+      },
+      "id": 73210987
+    },
+    {
+      "cityName": "Brighton",
+      "country": "United Kingdom",
+      "emoji": "🇬🇧",
+      "date": "2011-08-02T08:22:53.976Z",
+      "notes": "Day visit",
+      "position": {
+        "lat": 50.8284,
+        "lng": -0.1395
+      },
+      "id": 730495739
+    },
+    {
+      "cityName": "Leicester",
+      "country": "United Kingdom",
+      "emoji": "🇬🇧",
+      "date": "2009-03-08T08:22:53.976Z",
+      "notes": "Day visit",
+      "position": {
+        "lat": 52.633331,
+        "lng": -1.133333
+      },
+      "id": 730495756
+    },
+    {
+      "cityName": "Southampton",
+      "country": "United Kingdom",
+      "emoji": "🇬🇧",
+      "date": "2009-01-12T08:22:53.976Z",
+      "notes": "University open day",
+      "position": {
+        "lat": 50.909698,
+        "lng": -1.404351
+      },
+      "id": 730495711
+    },
+    {
+      "cityName": "Köln",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2007-04-17T08:22:53.976Z",
+      "notes": "Visit Aunt",
+      "position": {
+        "lat": 50.93333,
+        "lng": 6.953101
+      },
+      "id": 737038965
+    },
+    {
+      "cityName": "Paris",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2006-02-17T08:22:53.976Z",
+      "notes": "Disneyland",
+      "position": {
+        "lat": 48.864716,
+        "lng": 2.349014
+      },
+      "id": 73703826
+    },
+    {
+      "cityName": "Dusseldorf",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2005-07-17T08:22:53.976Z",
+      "notes": "Visit Aunt",
+      "position": {
+        "lat": 51.2217,
+        "lng": 6.7762
+      },
+      "id": 73703645
+    }
+  ]
+}
